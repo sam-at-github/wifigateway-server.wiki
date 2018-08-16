@@ -1,1 +1,1 @@
-[Wozwzers!](/Home)
+[Wozwzers!](Home.md)
