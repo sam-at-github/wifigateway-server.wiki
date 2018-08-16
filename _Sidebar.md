@@ -1,1 +1,1 @@
-[Wozwzers!](Home.md)
+[Wozwzers!](wiki)
